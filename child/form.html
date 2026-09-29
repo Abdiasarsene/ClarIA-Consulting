@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClarIA Consulting – Formulaire</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/form.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+<div class="bg-layer"></div>
+<div class="bg-grid"></div>
+
+<nav>
+  <a href="../home.html" style="text-decoration:none">
+    <div class="logo">Clar<span>IA</span> Consulting</div>
+  </a>
+  <button class="hamburger" id="hbg-form" onclick="toggleMenu(this,'nav-links-form')" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="lang-toggle">
+    <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">FR</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+  </div>
+</nav>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="form-header">
+    <div class="form-badge" data-fr="Diagnostic gratuit · 48h" data-en="Free diagnostic · 48h">Diagnostic gratuit · 48h</div>
+    <h1 class="form-title" data-fr="Avant de commencer,<br><em>voyons clair.</em>" data-en="Before we start,<br><em>let's see clearly.</em>">Avant de commencer,<br><em>voyons clair.</em></h1>
+    <p class="form-sub" data-fr="Remplissez ce formulaire en 2 minutes. Je reviens vers vous sous 48h avec un premier regard honnête sur votre situation — sans engagement." data-en="Fill out this form in 2 minutes. I'll get back to you within 48h with an honest first take on your situation — no commitment.">Remplissez ce formulaire en 2 minutes. Je reviens vers vous sous 48h avec un premier regard honnête sur votre situation — sans engagement.</p>
+  </div>
+
+  <!-- DOTS -->
+  <div class="step-dots">
+    <div class="dot active" id="dot-0"></div>
+    <div class="dot" id="dot-1"></div>
+    <div class="dot" id="dot-2"></div>
+    <div class="dot" id="dot-3"></div>
+  </div>
+
+  <!-- PROGRESS -->
+  <div class="progress-wrap">
+    <div class="progress-track"><div class="progress-bar" id="progress-bar"></div></div>
+    <div class="progress-label">
+      <span id="progress-step" data-fr="Étape 1 sur 4" data-en="Step 1 of 4">Étape 1 sur 4</span>
+      <span id="progress-pct">0%</span>
+    </div>
+  </div>
+
+  <!-- STEP 1 — Identité -->
+  <div class="step active" id="step-0">
+    <div class="question" id="q-name">
+      <div class="q-label" data-fr="Prénom et nom <span class='req'>*</span>" data-en="First and last name <span class='req'>*</span>">Prénom et nom <span class="req">*</span></div>
+      <input type="text" id="inp-name" placeholder="Ex: Kofi Mensah" autocomplete="name">
+      <div class="error-msg" data-fr="Ce champ est requis." data-en="This field is required.">Ce champ est requis.</div>
+    </div>
+    <div class="question" id="q-contact">
+      <div class="q-label" data-fr="Comment vous joindre ? <span class='req'>*</span>" data-en="How can I reach you? <span class='req'>*</span>">Comment vous joindre ? <span class="req">*</span></div>
+      <div class="radio-group radio-group-row" id="rg-contact">
+        <label class="radio-card" onclick="selectRadio(this,'contact')">
+          <input type="radio" name="contact" value="whatsapp">
+          <div class="radio-dot"></div>
+          <div class="radio-text">WhatsApp</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'contact')">
+          <input type="radio" name="contact" value="email">
+          <div class="radio-dot"></div>
+          <div class="radio-text">Email</div>
+        </label>
+      </div>
+      <div class="error-msg" id="err-contact" data-fr="Veuillez choisir une option." data-en="Please select an option.">Veuillez choisir une option.</div>
+    </div>
+    <div class="question" id="q-phone">
+      <div class="q-label" data-fr="Numéro de téléphone <span class='req'>*</span>" data-en="Phone number <span class='req'>*</span>">Numéro de téléphone <span class="req">*</span></div>
+      <input type="tel" id="inp-phone" placeholder="+229 01 XX XX XX XX" autocomplete="tel">
+      <div class="error-msg" data-fr="Ce champ est requis." data-en="This field is required.">Ce champ est requis.</div>
+    </div>
+    <div class="question" id="q-email">
+      <div class="q-label" data-fr="Adresse email <span class='req'>*</span>" data-en="Email address <span class='req'>*</span>">Adresse email <span class="req">*</span></div>
+      <input type="email" id="inp-email" placeholder="vous@exemple.com" autocomplete="email">
+      <div class="error-msg" data-fr="Veuillez entrer un email valide." data-en="Please enter a valid email.">Veuillez entrer un email valide.</div>
+    </div>
+    <div class="btn-row">
+      <button class="btn-next" onclick="goNext(0)" data-fr="Continuer →" data-en="Continue →">Continuer →</button>
+    </div>
+  </div>
+
+  <!-- STEP 2 — Projet -->
+  <div class="step" id="step-1">
+    <div class="question">
+      <div class="q-label" data-fr="Où en êtes-vous avec votre projet ? <span class='req'>*</span>" data-en="Where are you with your project? <span class='req'>*</span>">Où en êtes-vous avec votre projet ? <span class="req">*</span></div>
+      <div class="q-sub" data-fr="Choisissez la situation qui vous correspond le mieux." data-en="Choose the situation that best describes you.">Choisissez la situation qui vous correspond le mieux.</div>
+      <div class="radio-group" id="rg-stage">
+        <label class="radio-card" onclick="selectRadio(this,'stage')">
+          <input type="radio" name="stage" value="idea-raw">
+          <div class="radio-dot"></div>
+          <div class="radio-text" data-fr="💡 Idée non encore formalisée" data-en="💡 Idea not yet formalized">💡 Idée non encore formalisée</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'stage')">
+          <input type="radio" name="stage" value="idea-clear">
+          <div class="radio-dot"></div>
+          <div class="radio-text" data-fr="📋 Idée claire mais pas encore structurée" data-en="📋 Clear idea but not yet structured">📋 Idée claire mais pas encore structurée</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'stage')">
+          <input type="radio" name="stage" value="stalled">
+          <div class="radio-dot"></div>
+          <div class="radio-text" data-fr="🔧 Projet en cours mais bloqué" data-en="🔧 Project in progress but stalled">🔧 Projet en cours mais bloqué</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'stage')">
+          <input type="radio" name="stage" value="ai-support">
+          <div class="radio-dot"></div>
+          <div class="radio-text" data-fr="🤖 Projet lancé, besoin d'accompagnement IA/Data" data-en="🤖 Project launched, seeking AI/Data support">🤖 Projet lancé, besoin d'accompagnement IA/Data</div>
+        </label>
+      </div>
+      <div class="error-msg" id="err-stage" data-fr="Veuillez choisir une option." data-en="Please select an option.">Veuillez choisir une option.</div>
+    </div>
+    <div class="question" id="q-desc">
+      <div class="q-label" data-fr="Décrivez votre projet en 2-3 phrases <span class='req'>*</span>" data-en="Describe your project in 2-3 sentences <span class='req'>*</span>">Décrivez votre projet en 2-3 phrases <span class="req">*</span></div>
+      <textarea id="inp-desc" placeholder="Ex: Je veux créer une plateforme qui aide les artisans locaux à..."></textarea>
+      <div class="error-msg" data-fr="Ce champ est requis." data-en="This field is required.">Ce champ est requis.</div>
+    </div>
+    <div class="btn-row">
+      <button class="btn-back" onclick="goBack(1)" data-fr="← Retour" data-en="← Back">← Retour</button>
+      <button class="btn-next" onclick="goNext(1)" data-fr="Continuer →" data-en="Continue →">Continuer →</button>
+    </div>
+  </div>
+
+  <!-- STEP 3 — Besoin & Budget -->
+  <div class="step" id="step-2">
+    <div class="question">
+      <div class="q-label" data-fr="Quel est votre besoin prioritaire ? <span class='req'>*</span>" data-en="What is your top priority? <span class='req'>*</span>">Quel est votre besoin prioritaire ? <span class="req">*</span></div>
+      <div class="radio-group" id="rg-need">
+        <label class="radio-card" onclick="selectRadio(this,'need')">
+          <input type="radio" name="need" value="clarify">
+          <div class="radio-dot"></div>
+          <div class="radio-text" data-fr="🧭 Structurer et clarifier mon idée" data-en="🧭 Organize and clarify my idea">🧭 Structurer et clarifier mon idée</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'need')">
+          <input type="radio" name="need" value="plan">
+          <div class="radio-dot"></div>
+          <div class="radio-text" data-fr="📌 Construire un plan d'action concret" data-en="📌 Develop a concrete action plan">📌 Construire un plan d'action concret</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'need')">
+          <input type="radio" name="need" value="ai">
+          <div class="radio-dot"></div>
+          <div class="radio-text" data-fr="⚙️ Déployer une solution IA ou data" data-en="⚙️ Roll out an AI or data solution">⚙️ Déployer une solution IA ou data</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'need')">
+          <input type="radio" name="need" value="guidance">
+          <div class="radio-dot"></div>
+          <div class="radio-text" data-fr="🤷 Je ne sais pas encore, j'ai besoin d'orientation" data-en="🤷 I'm not sure yet; I need some guidance">🤷 Je ne sais pas encore, j'ai besoin d'orientation</div>
+        </label>
+      </div>
+      <div class="error-msg" id="err-need" data-fr="Veuillez choisir une option." data-en="Please select an option.">Veuillez choisir une option.</div>
+    </div>
+    <div class="question">
+      <div class="q-label" data-fr="Enveloppe budget pour ce projet <span class='req'>*</span>" data-en="Budget for this project <span class='req'>*</span>">Enveloppe budget pour ce projet <span class="req">*</span></div>
+      <div class="radio-group" id="rg-budget">
+        <label class="radio-card" onclick="selectRadio(this,'budget')">
+          <input type="radio" name="budget" value="low">
+          <div class="radio-dot"></div>
+          <div class="radio-text">Moins de 30 000 FCFA / &lt; 50€</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'budget')">
+          <input type="radio" name="budget" value="mid">
+          <div class="radio-dot"></div>
+          <div class="radio-text">30 000 – 150 000 FCFA / 50–250€</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'budget')">
+          <input type="radio" name="budget" value="high">
+          <div class="radio-dot"></div>
+          <div class="radio-text">150 000 FCFA+ / 250€+</div>
+        </label>
+        <label class="radio-card" onclick="selectRadio(this,'budget')">
+          <input type="radio" name="budget" value="undefined">
+          <div class="radio-dot"></div>
+          <div class="radio-text" data-fr="Pas encore défini" data-en="Not yet determined">Pas encore défini</div>
+        </label>
+      </div>
+      <div class="error-msg" id="err-budget" data-fr="Veuillez choisir une option." data-en="Please select an option.">Veuillez choisir une option.</div>
+    </div>
+    <div class="btn-row">
+      <button class="btn-back" onclick="goBack(2)" data-fr="← Retour" data-en="← Back">← Retour</button>
+      <button class="btn-next" onclick="goNext(2)" data-fr="Continuer →" data-en="Continue →">Continuer →</button>
+    </div>
+  </div>
+
+  <!-- STEP 4 — Message libre -->
+  <div class="step" id="step-3">
+    <div class="question">
+      <div class="q-label" data-fr="Y a-t-il autre chose à préciser ?" data-en="Anything else you'd like to clarify?">Y a-t-il autre chose à préciser ?</div>
+      <div class="q-sub" data-fr="Optionnel — mais ceux qui répondent ici sont souvent prioritaires 😊" data-en="Optional — but those who answer here often get priority 😊">Optionnel — mais ceux qui répondent ici sont souvent prioritaires 😊</div>
+      <textarea id="inp-note" placeholder="..."></textarea>
+    </div>
+    <div class="gold-line"></div>
+    <div style="background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.2);border-radius:3px;padding:1.2rem 1.4rem;margin-bottom:2rem">
+      <p style="font-size:0.82rem;color:#b8c2d4;line-height:1.6" data-fr="En soumettant ce formulaire, vous acceptez d'être contacté par Abdias Arsène Z. dans le cadre de votre demande. Aucun engagement de votre part." data-en="By submitting this form, you agree to be contacted by Abdias Arsène Z. regarding your request. No commitment required.">En soumettant ce formulaire, vous acceptez d'être contacté par Abdias Arsène Z. dans le cadre de votre demande. Aucun engagement de votre part.</p>
+    </div>
+    <div class="btn-row">
+      <button class="btn-back" onclick="goBack(3)" data-fr="← Retour" data-en="← Back">← Retour</button>
+      <button class="btn-next" onclick="submitForm()" data-fr="Envoyer ma demande ✓" data-en="Submit my request ✓">Envoyer ma demande ✓</button>
+    </div>
+  </div>
+
+  <!-- SUCCESS -->
+  <div class="success" id="success">
+    <div class="success-icon">✅</div>
+    <h2 data-fr="Merci, j'ai bien reçu<br>votre message." data-en="Thank you — I've received<br>your message.">Merci, j'ai bien reçu<br>votre message.</h2>
+    <div class="gold-line"></div>
+    <p data-fr="Je prends le temps de lire ce que vous m'avez partagé avant de vous répondre. Vous aurez de mes nouvelles sous 48h — avec un premier regard concret sur votre situation." data-en="I take the time to read what you've shared before getting back to you. You'll hear from me within 48h — with a clear, honest first take on your situation.">Je prends le temps de lire ce que vous m'avez partagé avant de vous répondre. Vous aurez de mes nouvelles sous 48h — avec un premier regard concret sur votre situation.</p>
+    <p style="margin-top:0.8rem;font-size:0.85rem;color:#8a93a8" data-fr="En attendant, voir clair avant d'agir." data-en="Until then, see clearly before you act.">En attendant, voir clair avant d'agir.</p>
+    <div class="success-sig">— Abdias Arsène Z.</div>
+    <a href="../home.html" style="display:inline-block;margin-top:2rem;border:1px solid rgba(201,168,76,0.35);color:var(--gold);padding:0.7rem 1.8rem;border-radius:2px;font-size:0.82rem;letter-spacing:0.08em;text-transform:uppercase" data-fr="← Retour au site" data-en="← Back to website">← Retour au site</a>
+  </div>
+
+</div><!-- end .page -->
+
+<script>
+var lang = 'fr';
+var currentStep = 0;
+var totalSteps = 4;
+
+// ── Lang ──
+function setLang(l) {
+  lang = l;
+  document.getElementById('btn-fr').classList.toggle('active', l==='fr');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-fr],[data-en]').forEach(function(el){
+    var t = el.getAttribute('data-'+l);
+    if(!t) return;
+    if(el.tagName==='H1'||el.tagName==='H2'||el.classList.contains('q-label')) el.innerHTML=t;
+    else el.textContent=t;
+  });
+}
+
+// ── Radio ──
+function selectRadio(card, group) {
+  document.querySelectorAll('[name='+group+']').forEach(function(r){
+    r.closest('.radio-card').classList.remove('selected');
+  });
+  card.classList.add('selected');
+  card.querySelector('input').checked = true;
+  var errId = 'err-'+group;
+  var errEl = document.getElementById(errId);
+  if(errEl) errEl.style.display='none';
+}
+
+// ── Validate ──
+function validateStep(n) {
+  var ok = true;
+
+  if(n===0) {
+    // name
+    var name = document.getElementById('inp-name');
+    var qName = document.getElementById('q-name');
+    if(!name.value.trim()){qName.classList.add('has-error');ok=false;}
+    else qName.classList.remove('has-error');
+    // contact
+    var contact = document.querySelector('[name=contact]:checked');
+    var errC = document.getElementById('err-contact');
+    if(!contact){errC.style.display='block';ok=false;}
+    else errC.style.display='none';
+    // phone
+    var phone = document.getElementById('inp-phone');
+    var qPhone = document.getElementById('q-phone');
+    if(!phone.value.trim()){qPhone.classList.add('has-error');ok=false;}
+    else qPhone.classList.remove('has-error');
+    // email
+    var email = document.getElementById('inp-email');
+    var qEmail = document.getElementById('q-email');
+    if(!email.value.trim()||!email.value.includes('@')){qEmail.classList.add('has-error');ok=false;}
+    else qEmail.classList.remove('has-error');
+  }
+
+  if(n===1) {
+    var stage = document.querySelector('[name=stage]:checked');
+    var errS = document.getElementById('err-stage');
+    if(!stage){errS.style.display='block';ok=false;}
+    else errS.style.display='none';
+    var desc = document.getElementById('inp-desc');
+    var qDesc = document.getElementById('q-desc');
+    if(!desc.value.trim()){qDesc.classList.add('has-error');ok=false;}
+    else qDesc.classList.remove('has-error');
+  }
+
+  if(n===2) {
+    var need = document.querySelector('[name=need]:checked');
+    var errN = document.getElementById('err-need');
+    if(!need){errN.style.display='block';ok=false;}
+    else errN.style.display='none';
+    var budget = document.querySelector('[name=budget]:checked');
+    var errB = document.getElementById('err-budget');
+    if(!budget){errB.style.display='block';ok=false;}
+    else errB.style.display='none';
+  }
+
+  return ok;
+}
+
+// ── Navigation ──
+function updateUI() {
+  // dots
+  for(var i=0;i<totalSteps;i++){
+    var d = document.getElementById('dot-'+i);
+    d.className = 'dot';
+    if(i===currentStep) d.classList.add('active');
+    else if(i<currentStep) d.classList.add('done');
+  }
+  // progress
+  var pct = Math.round((currentStep/totalSteps)*100);
+  document.getElementById('progress-bar').style.width = pct+'%';
+  document.getElementById('progress-pct').textContent = pct+'%';
+  var stepLabels = {
+    fr:['Étape 1 sur 4','Étape 2 sur 4','Étape 3 sur 4','Étape 4 sur 4'],
+    en:['Step 1 of 4','Step 2 of 4','Step 3 of 4','Step 4 of 4']
+  };
+  var labelEl = document.getElementById('progress-step');
+  if(currentStep < totalSteps) {
+    labelEl.textContent = stepLabels[lang][currentStep];
+    labelEl.setAttribute('data-fr', stepLabels['fr'][currentStep]);
+    labelEl.setAttribute('data-en', stepLabels['en'][currentStep]);
+  }
+}
+
+function goNext(n) {
+  if(!validateStep(n)) return;
+  document.getElementById('step-'+n).classList.remove('active');
+  currentStep = n+1;
+  if(currentStep < totalSteps) {
+    document.getElementById('step-'+currentStep).classList.add('active');
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  updateUI();
+  if(typeof pingSheets==='function') pingSheets(currentStep, 'in_progress');
+}
+
+function goBack(n) {
+  document.getElementById('step-'+n).classList.remove('active');
+  currentStep = n-1;
+  document.getElementById('step-'+currentStep).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  updateUI();
+}
+
+function submitForm() {
+  for(var i=0;i<totalSteps;i++){
+    var s = document.getElementById('step-'+i);
+    if(s) s.style.display='none';
+  }
+  document.getElementById('progress-bar').style.width='100%';
+  document.getElementById('progress-pct').textContent='100%';
+  document.getElementById('success').style.display='block';
+  setLang(lang);
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(typeof pingSheets==='function') pingSheets(currentStep, 'submitted');
+}
+
+updateUI();
+
+// Ping Sheets à chaque saisie
+['inp-name','inp-phone','inp-email','inp-desc','inp-note'].forEach(function(id){
+  var el = document.getElementById(id);
+  if(el) el.addEventListener('input', function(){ if(typeof pingSheets==='function') pingSheets(currentStep,'in_progress'); });
+});
+document.querySelectorAll('.radio-card').forEach(function(card){
+  card.addEventListener('click', function(){ if(typeof pingSheets==='function') pingSheets(currentStep,'in_progress'); });
+});
+</script>
+<script src="../assets/js/sheets.js"></script>
+<script>
+function toggleMenu(btn,id){btn.classList.toggle("open");document.getElementById(id).classList.toggle("open");}
+</script>
+</body>
+</html>

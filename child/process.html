@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClarIA Consulting – Comment ça se passe</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/process.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+
+<nav>
+  <a href="../home.html">
+    <div class="logo">Clar<span>IA</span> Consulting</div>
+  </a>
+  <div class="nav-links" id="nav-links-proc">
+    <a href="../home.html#services" data-fr="Domaines" data-en="Fields">Domaines</a>
+    <a href="../home.html#packs" data-fr="Offres" data-en="Packages">Offres</a>
+    <a href="about.html" class="active" data-fr="L'équipe" data-en="Team">L'équipe</a>
+    <a href="process.html" class="active"   data-fr="Processus" data-en="Process">Processus</a>
+
+  </div>
+  <button class="hamburger" id="hamburger-proc" onclick="toggleMenu(this,'nav-links-proc')" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="nav-right">
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">FR</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+    <button class="nav-cta" onclick="window.location.href='form.html'" style="margin-left:1rem" data-fr="Votre demande" data-en="Your Inquiry">Votre demande</button>
+  </div>
+</nav>
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="eyebrow" data-fr="De l'idée à la mission" data-en="From idea to mission">De l'idée à la mission</div>
+  <h1 data-fr="Comment<br><em>ça se passe.</em>" data-en="How it<br><em>works.">Comment<br><em>ça se passe.</em></h1>
+  <p class="hero-sub" data-fr="Un processus clair, sans surprise. Vous savez à chaque étape ce qui se passe, qui intervient, et ce que ça implique pour vous." data-en="A clear process, no surprises. At every step you know what's happening, who's involved, and what it means for you.">Un processus clair, sans surprise. Vous savez à chaque étape ce qui se passe, qui intervient, et ce que ça implique pour vous.</p>
+</div>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-inner">
+    <div class="strip-step">
+      <div class="strip-num active-dot">1</div>
+      <span class="strip-label" data-fr="Formulaire" data-en="Form">Formulaire</span>
+    </div>
+    <div class="strip-arrow"></div>
+    <div class="strip-step">
+      <div class="strip-num">2</div>
+      <span class="strip-label" data-fr="Premier contact" data-en="First contact">Premier contact</span>
+    </div>
+    <div class="strip-arrow"></div>
+    <div class="strip-step">
+      <div class="strip-num">3</div>
+      <span class="strip-label" data-fr="Appel de diagnostic" data-en="Diagnostic call">Appel de diagnostic</span>
+    </div>
+    <div class="strip-arrow"></div>
+    <div class="strip-step">
+      <div class="strip-num">4</div>
+      <span class="strip-label" data-fr="Rencontre (optionnel)" data-en="Meeting (optional)">Rencontre (optionnel)</span>
+    </div>
+    <div class="strip-arrow"></div>
+    <div class="strip-step">
+      <div class="strip-num">5</div>
+      <span class="strip-label" data-fr="Choix du pack" data-en="Package choice">Choix du pack</span>
+    </div>
+    <div class="strip-arrow"></div>
+    <div class="strip-step">
+      <div class="strip-num">6</div>
+      <span class="strip-label" data-fr="Paiement" data-en="Payment">Paiement</span>
+    </div>
+    <div class="strip-arrow"></div>
+    <div class="strip-step">
+      <div class="strip-num">7</div>
+      <span class="strip-label" data-fr="Début de mission" data-en="Mission start">Début de mission</span>
+    </div>
+  </div>
+</div>
+
+<div class="gold-rule"></div>
+
+<!-- STEPS -->
+<section class="steps-section">
+  <div class="steps-inner">
+    <div class="section-label reveal" data-fr="Le parcours détaillé" data-en="The detailed journey">Le parcours détaillé</div>
+
+    <!-- STEP 1 -->
+    <div class="step-card reveal">
+      <div class="step-left">
+        <div class="step-big-num">1</div>
+        <div class="step-dot"></div>
+      </div>
+      <div class="step-right">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <div class="step-phase" data-fr="Démarrage" data-en="Getting started">Démarrage</div>
+            <div class="step-title" data-fr="Vous remplissez le formulaire" data-en="You fill out the form">Vous remplissez le formulaire</div>
+          </div>
+          <span class="step-badge badge-gold" data-fr="2 minutes" data-en="2 minutes">2 minutes</span>
+        </div>
+        <p class="step-desc" data-fr="Tout commence ici. Vous nous partagez l'essentiel : qui vous êtes, où en est votre projet, ce que vous cherchez. Pas besoin d'avoir tout clair — c'est justement pour ça qu'on est là." data-en="Everything starts here. You share the essentials: who you are, where your project stands, what you're looking for. No need to have everything figured out — that's exactly why we're here.">Tout commence ici. Vous nous partagez l'essentiel : qui vous êtes, où en est votre projet, ce que vous cherchez. Pas besoin d'avoir tout clair — c'est justement pour ça qu'on est là.</p>
+        <div class="step-details">
+          <div class="detail-item">
+            <div class="detail-icon">📋</div>
+            <div class="detail-text"><strong data-fr="Ce que vous faites" data-en="What you do">Ce que vous faites</strong><span data-fr="Remplir le formulaire de contact" data-en="Fill out the contact form">Remplir le formulaire de contact</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">⏱</div>
+            <div class="detail-text"><strong data-fr="Délai de réponse" data-en="Response time">Délai de réponse</strong><span data-fr="Sous 48h maximum" data-en="Within 48h maximum">Sous 48h maximum</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">🔒</div>
+            <div class="detail-text"><strong data-fr="Engagement" data-en="Commitment">Engagement</strong><span data-fr="Aucun à cette étape" data-en="None at this stage">Aucun à cette étape</span></div>
+          </div>
+        </div>
+        <div class="step-who">
+          <span class="who-label" data-fr="Intervenant :" data-en="Who's involved:">Intervenant :</span>
+          <span class="who-pill client"><span class="who-dot"></span><span data-fr="Vous" data-en="You">Vous</span></span>
+        </div>
+        <div style="margin-top:1.5rem">
+          <a href="form.html" class="btn-gold" style="display:inline-block;background:var(--gold);color:var(--navy);padding:0.7rem 2rem;border-radius:2px;font-size:0.82rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:background 0.2s" data-fr="Remplir le formulaire →" data-en="Fill out the form →">Remplir le formulaire →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="connector"><span class="connector-arrow">↓</span></div>
+
+    <!-- STEP 2 -->
+    <div class="step-card featured reveal">
+      <div class="step-left">
+        <div class="step-big-num">2</div>
+        <div class="step-dot"></div>
+      </div>
+      <div class="step-right">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <div class="step-phase" data-fr="Premier contact" data-en="First contact">Premier contact</div>
+            <div class="step-title" data-fr="Notre Consultant Associé vous contacte" data-en="Our Associate Consultant reaches out">Notre Consultant Associé vous contacte</div>
+          </div>
+          <span class="step-badge badge-key" data-fr="Sous 48h" data-en="Within 48h">Sous 48h</span>
+        </div>
+        <p class="step-desc" data-fr="Dès réception de votre formulaire, Rodrigue — notre consultant associé — vous contacte directement via WhatsApp ou email selon votre préférence. Il prend connaissance de votre situation, répond à vos premières questions et planifie avec vous l'appel de diagnostic." data-en="As soon as your form is received, Rodrigue — our partner consultant — contacts you directly via WhatsApp or email according to your preference. He reviews your situation, answers your initial questions and schedules your diagnostic call.">Dès réception de votre formulaire, Rodrigue — notre consultant associé — vous contacte directement via WhatsApp ou email selon votre préférence. Il prend connaissance de votre situation, répond à vos premières questions et planifie avec vous l'appel de diagnostic.</p>
+        <div class="step-details">
+          <div class="detail-item">
+            <div class="detail-icon">💬</div>
+            <div class="detail-text"><strong data-fr="Canal" data-en="Channel">Canal</strong><span data-fr="WhatsApp ou Email" data-en="WhatsApp or Email">WhatsApp ou Email</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">📅</div>
+            <div class="detail-text"><strong data-fr="Objectif" data-en="Goal">Objectif</strong><span data-fr="Planifier l'appel de diagnostic" data-en="Schedule the diagnostic call">Planifier l'appel de diagnostic</span></div>
+          </div>
+        </div>
+        <div class="step-who">
+          <span class="who-label" data-fr="Intervenant :" data-en="Who's involved:">Intervenant :</span>
+          <span class="who-pill rodrigue"><span class="who-dot"></span>Rodrigue</span>
+          <span class="who-pill client"><span class="who-dot"></span><span data-fr="Vous" data-en="You">Vous</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="connector"><span class="connector-arrow">↓</span></div>
+
+    <!-- STEP 3 -->
+    <div class="step-card featured reveal">
+      <div class="step-left">
+        <div class="step-big-num">3</div>
+        <div class="step-dot"></div>
+      </div>
+      <div class="step-right">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <div class="step-phase" data-fr="Appel de diagnostic" data-en="Diagnostic call">Appel de diagnostic</div>
+            <div class="step-title" data-fr="On explore votre projet ensemble" data-en="We explore your project together">On explore votre projet ensemble</div>
+          </div>
+          <span class="step-badge badge-gold" data-fr="30 – 45 min" data-en="30 – 45 min">30 – 45 min</span>
+        </div>
+        <p class="step-desc" data-fr="C'est le cœur du processus. Nous posons les bases afin d'apporter un  regard stratégique sur votre projet. Ensemble, on identifie le vrai problème, les premiers leviers d'action, et on vous dit honnêtement si — et comment — on peut vous aider." data-en="This is the heart of the process. We lay the groundwork to provide a strategic perspective on your project. Together, we identify the real problem and the key areas for action, and we’ll be honest with you about whether—and how—we can help.">C'est le cœur du processus. Nous posons les bases afin d'apporter un regard stratégique sur votre projet. Ensemble, on identifie le vrai problème, les premiers leviers d'action, et on vous dit honnêtement si — et comment — on peut vous aider.</p>
+        <div class="step-details">
+          <div class="detail-item">
+            <div class="detail-icon">🎯</div>
+            <div class="detail-text"><strong data-fr="Résultat" data-en="Outcome">Résultat</strong><span data-fr="Un premier regard clair sur votre situation" data-en="A clear first take on your situation">Un premier regard clair sur votre situation</span></div>
+          </div>
+          <div class="detail-item">
+            <!-- <div class="detail-icon">💡</div> -->
+            <!-- <div class="detail-text"><strong data-fr="Gratuit" data-en="Free">Gratuit</strong><span data-fr="Cet appel ne vous coûte rien" data-en="This call costs you nothing">Cet appel ne vous coûte rien</span></div> -->
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">🌍</div>
+            <div class="detail-text"><strong data-fr="Format" data-en="Format">Format</strong><span data-fr="Zoom, Google Meet ou WhatsApp" data-en="Zoom, Google Meet or WhatsApp">Zoom, Google Meet ou WhatsApp</span></div>
+          </div>
+        </div>
+        <div class="step-who">
+          <span class="who-label" data-fr="Intervenants :" data-en="Who's involved:">Intervenants :</span>
+          <span class="who-pill abdias"><span class="who-dot"></span>Abdias Arsène</span>
+          <span class="who-pill rodrigue"><span class="who-dot"></span>Rodrigue</span>
+          <span class="who-pill client"><span class="who-dot"></span><span data-fr="Vous" data-en="You">Vous</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="connector"><span class="connector-arrow">↓</span></div>
+
+    <!-- STEP 4 — OPTIONAL -->
+    <div class="step-card optional reveal">
+      <div class="step-left">
+        <div class="step-big-num">4</div>
+        <div class="step-dot"></div>
+      </div>
+      <div class="step-right">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <div class="step-phase" data-fr="Rencontre terrain" data-en="On-site meeting">Rencontre terrain</div>
+            <div class="step-title" data-fr="On se voit en présentiel" data-en="We meet in person">On se voit en présentiel</div>
+          </div>
+          <span class="step-badge badge-optional" data-fr="Optionnel" data-en="Optional">Optionnel</span>
+        </div>
+        <p class="step-desc" data-fr="Pour les projets qui le nécessitent, ou simplement si vous le souhaitez, on peut se rencontrer physiquement à Cotonou. Cette étape est particulièrement utile pour les projets complexes nécessitant une immersion terrain ou pour les clients qui préfèrent travailler en face à face." data-en="For projects that require it, or simply if you prefer, we can meet physically in Cotonou. This step is particularly useful for complex projects requiring field immersion, or for clients who prefer working face to face.">Pour les projets qui le nécessitent, ou simplement si vous le souhaitez, on peut se rencontrer physiquement à Cotonou. Cette étape est particulièrement utile pour les projets complexes nécessitant une immersion terrain ou pour les clients qui préfèrent travailler en face à face.</p>
+        <div class="step-details">
+          <div class="detail-item">
+            <div class="detail-icon">📍</div>
+            <div class="detail-text"><strong data-fr="Lieu" data-en="Location">Lieu</strong><span data-fr="Cotonou, Bénin" data-en="Cotonou, Benin">Cotonou, Bénin</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">🤝</div>
+            <div class="detail-text"><strong data-fr="Pour qui" data-en="For whom">Pour qui</strong><span data-fr="Projets locaux ou passage à Cotonou" data-en="Local projects or visit to Cotonou">Projets locaux ou passage à Cotonou</span></div>
+          </div>
+        </div>
+        <div class="step-who">
+          <span class="who-label" data-fr="Intervenants :" data-en="Who's involved:">Intervenants :</span>
+          <span class="who-pill abdias"><span class="who-dot"></span>Abdias Arsène</span>
+          <span class="who-pill rodrigue"><span class="who-dot"></span>Rodrigue</span>
+          <span class="who-pill client"><span class="who-dot"></span><span data-fr="Vous" data-en="You">Vous</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="connector"><span class="connector-arrow">↓</span></div>
+
+    <!-- STEP 5 -->
+    <div class="step-card reveal">
+      <div class="step-left">
+        <div class="step-big-num">5</div>
+        <div class="step-dot"></div>
+      </div>
+      <div class="step-right">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <div class="step-phase" data-fr="Proposition" data-en="Proposal">Proposition</div>
+            <div class="step-title" data-fr="Vous choisissez votre pack" data-en="You choose your package">Vous choisissez votre pack</div>
+          </div>
+          <span class="step-badge badge-gold" data-fr="Sur mesure" data-en="Tailored">Sur mesure</span>
+        </div>
+        <p class="step-desc" data-fr="Suite au diagnostic, on vous recommande le pack le mieux adapté à votre situation réelle. Pas de survente — si le Pack 1 suffit, on vous dit le Pack 1. Vous validez en toute connaissance de cause." data-en="Following the diagnostic, we recommend the package best suited to your actual situation. No overselling — if Pack 1 is enough, we'll say Pack 1. You decide with full clarity.">Suite au diagnostic, on vous recommande le pack le mieux adapté à votre situation réelle. Pas de survente — si le Pack 1 suffit, on vous dit le Pack 1. Vous validez en toute connaissance de cause.</p>
+        <div class="step-details">
+          <div class="detail-item">
+            <div class="detail-icon">📦</div>
+            <div class="detail-text"><strong data-fr="Pack 1" data-en="Pack 1">Pack 1</strong><span>À partir de 25 000 FCFA</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">📦</div>
+            <div class="detail-text"><strong data-fr="Pack 2" data-en="Pack 2">Pack 2</strong><span>75 000 – 200 000 FCFA</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">📦</div>
+            <div class="detail-text"><strong data-fr="Pack 3" data-en="Pack 3">Pack 3</strong><span data-fr="À partir de 150 000 FCFA/mois (240€/mois)" data-en="Starting at 150,000 CFA francs per month (240 euros per month)">À partir de 150 000 FCFA/mois (240€/mois)</span></div>
+          </div>
+        </div>
+        <div class="step-who">
+          <span class="who-label" data-fr="Décision :" data-en="Decision:">Décision :</span>
+          <span class="who-pill client"><span class="who-dot"></span><span data-fr="Vous, librement" data-en="You, freely">Vous, librement</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="connector"><span class="connector-arrow">↓</span></div>
+
+    <!-- STEP 6 -->
+    <div class="step-card reveal">
+      <div class="step-left">
+        <div class="step-big-num">6</div>
+        <div class="step-dot"></div>
+      </div>
+      <div class="step-right">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <div class="step-phase" data-fr="Confirmation" data-en="Confirmation">Confirmation</div>
+            <div class="step-title" data-fr="Paiement sécurisé" data-en="Secure payment">Paiement sécurisé</div>
+          </div>
+          <span class="step-badge badge-gold" data-fr="Simple & rapide" data-en="Simple & fast">Simple & rapide</span>
+        </div>
+        <p class="step-desc" data-fr="Une fois le pack choisi, vous procédez au paiement via les moyens disponibles — Mobile Money, virement ou autre selon votre localisation. Le paiement confirme officiellement le démarrage de la mission." data-en="Once the package is chosen, you proceed to payment via available methods — Mobile Money, bank transfer or other depending on your location. Payment officially confirms the mission start.">Une fois le pack choisi, vous procédez au paiement via les moyens disponibles — Mobile Money, virement ou autre selon votre localisation. Le paiement confirme officiellement le démarrage de la mission.</p>
+        <div class="step-details">
+          <div class="detail-item">
+            <div class="detail-icon">📱</div>
+            <div class="detail-text"><strong data-fr="Mobile Money" data-en="Mobile Money">Mobile Money</strong><span>MTN, Moov</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">🌐</div>
+            <div class="detail-text"><strong data-fr="International" data-en="International">International</strong><span data-fr="Virement, PayPal" data-en="Bank transfer, PayPal">Virement, PayPal</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">📄</div>
+            <div class="detail-text"><strong data-fr="Reçu" data-en="Receipt">Reçu</strong><span data-fr="Confirmé immédiatement" data-en="Confirmed immediately">Confirmé immédiatement</span></div>
+          </div>
+        </div>
+        <div class="step-who">
+          <span class="who-label" data-fr="Intervenant :" data-en="Who's involved:">Intervenant :</span>
+          <span class="who-pill client"><span class="who-dot"></span><span data-fr="Vous" data-en="You">Vous</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="connector"><span class="connector-arrow">↓</span></div>
+
+    <!-- STEP 7 -->
+    <div class="step-card featured reveal">
+      <div class="step-left">
+        <div class="step-big-num">7</div>
+        <div class="step-dot"></div>
+      </div>
+      <div class="step-right">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <div class="step-phase" data-fr="Mission" data-en="Mission">Mission</div>
+            <div class="step-title" data-fr="On commence. Vraiment." data-en="We start. For real.">On commence. Vraiment.</div>
+          </div>
+          <span class="step-badge badge-gold" data-fr="🚀 C'est parti" data-en="🚀 Let's go">🚀 C'est parti</span>
+        </div>
+        <p class="step-desc" data-fr="Le paiement reçu, la mission démarre sans délai. Vous recevez un message de confirmation avec les premières étapes concrètes. Abdias prend en main le pilotage de votre accompagnement — avec rigueur, clarté, et une seule priorité : vos résultats." data-en="Payment received, the mission starts immediately. You receive a confirmation message with the first concrete steps. Abdias takes charge of your engagement — with rigor, clarity, and one single priority: your results.">Le paiement reçu, la mission démarre sans délai. Vous recevez un message de confirmation avec les premières étapes concrètes. Abdias prend en main le pilotage de votre accompagnement — avec rigueur, clarté, et une seule priorité : vos résultats.</p>
+        <div class="step-details">
+          <div class="detail-item">
+            <div class="detail-icon">⚡</div>
+            <div class="detail-text"><strong data-fr="Démarrage" data-en="Start">Démarrage</strong><span data-fr="Immédiat après paiement" data-en="Immediate after payment">Immédiat après paiement</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon">🎯</div>
+            <div class="detail-text"><strong data-fr="Votre interlocuteur" data-en="Your contact">Votre interlocuteur</strong><span data-fr="Abdias Arsène, directement" data-en="Abdias Arsène, directly">Abdias Arsène, directement</span></div>
+          </div>
+        </div>
+        <div class="step-who">
+          <span class="who-label" data-fr="Pilotage :" data-en="Lead:">Pilotage :</span>
+          <span class="who-pill abdias"><span class="who-dot"></span>Abdias Arsène</span>
+          <span class="who-pill client"><span class="who-dot"></span><span data-fr="Vous" data-en="You">Vous</span></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="gold-rule"></div>
+
+<!-- GUARANTEE -->
+<section class="guarantee">
+  <div class="guarantee-inner">
+    <div class="guarantee-grid reveal">
+      <div class="guarantee-item">
+        <div class="g-icon">🤝</div>
+        <div class="g-title" data-fr="Aucun engagement avant l'appel" data-en="No commitment before the call">Aucun engagement avant l'appel</div>
+        <p class="g-desc" data-fr="Le formulaire et l'appel de diagnostic sont entièrement gratuits. Vous décidez ensuite — librement." data-en="The form and diagnostic call are completely free. You decide after — freely.">Le formulaire et l'appel de diagnostic sont entièrement gratuits. Vous décidez ensuite — librement.</p>
+      </div>
+      <div class="guarantee-item">
+        <div class="g-icon">👤</div>
+        <div class="g-title" data-fr="Vous parlez directement à nous" data-en="You speak directly to us">Vous parlez directement à nous</div>
+        <p class="g-desc" data-fr="Pas d'intermédiaire, pas de junior. Abdias et Rodrigue s'impliquent personnellement sur chaque dossier." data-en="No intermediary, no junior. Abdias and Rodrigue personally commit to every case.">Pas d'intermédiaire, pas de junior. Abdias et Rodrigue s'impliquent personnellement sur chaque dossier.</p>
+      </div>
+      <div class="guarantee-item">
+        <div class="g-icon">💬</div>
+        <div class="g-title" data-fr="Une réponse sous 48h, toujours" data-en="A reply within 48h, always">Une réponse sous 48h, toujours</div>
+        <p class="g-desc" data-fr="Formulaire soumis, vous avez de nos nouvelles dans les 48 heures. Sans exception." data-en="Form submitted, you hear from us within 48 hours. No exception.">Formulaire soumis, vous avez de nos nouvelles dans les 48 heures. Sans exception.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-rule"></div>
+
+<!-- CTA -->
+<section class="cta reveal">
+  <h2 data-fr="Prêt à <em>démarrer ?</em>" data-en="Ready to <em>get started?</em>">Prêt à <em>démarrer ?</em></h2>
+  <p data-fr="Étape 1 : remplissez le formulaire. Le reste, on s'en occupe." data-en="Step 1: fill out the form. We handle the rest.">Étape 1 : remplissez le formulaire. Le reste, on s'en occupe.</p>
+  <div class="cta-btns">
+    <a href="../child/form.html" class="btn-gold" data-fr="Remplir le formulaire →" data-en="Fill out the form →">Remplir le formulaire →</a>
+    <a href="../home.html#packs" class="btn-ghost" data-fr="Voir les packs" data-en="View packages">Voir les packs</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Clar<span>IA</span> Consulting</div>
+  <div data-fr="Abdias Arsène Z. · Consultant en Structuration & IA · Cotonou, Bénin" data-en="Abdias Arsène Z. · Project Structuring & AI Consultant · Cotonou, Benin">Abdias Arsène Z. · Consultant en Structuration & IA · Cotonou, Bénin</div>
+  <div>© 2025</div>
+</footer>
+
+<script src="../assets/js/process.js"></script>
+<script>
+function toggleMenu(btn, menuId){
+  btn.classList.toggle('open');
+  document.getElementById(menuId).classList.toggle('open');
+}
+</script>
+</body>
+</html>

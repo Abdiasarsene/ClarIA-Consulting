@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClarIA Consulting – IA & Data</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,+2000;0,700;1,300;1,400&family=DM+Sans:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/ia_data.css">
+<link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body>
+
+<nav>
+  <a href="../home.html">
+    <div class="logo">Clar<span>IA</span> Consulting</div>
+  </a>
+  <div class="nav-links">
+    <a href="../home.html#services" data-fr="Domaines" data-en="Fields">Domaines</a>
+    <a href="../home.html#packs" data-fr="Offres" data-en="Packages">Offres</a>
+    <a href="about.html" class="active" data-fr="L'équipe" data-en="Team">L'équipe</a>
+    <a href="process.html" class="active"   data-fr="Processus" data-en="Process">Processus</a>
+  </div>
+  <div class="nav-right">
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">FR</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+    <button class="nav-cta" onclick="window.location.href='./form.html'" style="margin-left:1rem" data-fr="Votre demande" data-en="Your Inquiry">Votre demande</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-visual">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="eyebrow" data-fr="Intelligence Artificielle & Data" data-en="Artificial Intelligence & Data">Intelligence Artificielle & Data</div>
+    <h1 data-fr="Des systèmes IA<br><strong>qui décident.</strong><em>Pas qui existent.</em>" data-en="AI systems<br><strong>that decide.</strong><em>Not just exist.</em>">Des systèmes IA<br><strong>qui décident.</strong><em>Pas qui existent.</em></h1>
+    <p class="hero-sub" data-fr="Du modèle à la production, je conçois des architectures IA alignées sur vos décisions métier — robustes, traçables et réellement opérationnelles." data-en="From model to production, I design AI architectures aligned with your business decisions — robust, traceable and genuinely operational.">Du modèle à la production, je conçois des architectures IA alignées sur vos décisions métier — robustes, traçables et réellement opérationnelles.</p>
+    <div class="hero-tags">
+      <span class="hero-tag">LLM & RAG</span>
+      <span class="hero-tag">Deep Learning</span>
+      <span class="hero-tag">NLP</span>
+      <span class="hero-tag">MLOps</span>
+      <span class="hero-tag">Data Engineering</span>
+      <span class="hero-tag">Predictive Analytics</span>
+    </div>
+  </div>
+  <!-- <div class="scroll-hint"><span class="scroll-line"></span><span data-fr="Découvrir" data-en="Discover">Découvrir</span></div> -->
+</div>
+
+<div class="gold-rule"></div>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="inner">
+    <div class="services-header reveal">
+      <div>
+        <div class="section-label" data-fr="Mes services" data-en="My services">Mes services</div>
+        <h2 data-fr="Quatre axes<br><em>d'expertise.</em>" data-en="Four axes<br><em>of expertise.</em>">Quatre axes<br><em>d'expertise.</em></h2>
+      </div>
+      <p data-fr="Chaque service part d'un problème décisionnel concret. Je ne déploie pas des modèles pour exister — je conçois des systèmes pour agir." data-en="Every service starts from a concrete decision problem. I don't deploy models to exist — I design systems to act.">Chaque service part d'un problème décisionnel concret. Je ne déploie pas des modèles pour exister — je conçois des systèmes pour agir.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="svc-card reveal">
+        <div class="svc-bg-num">01</div>
+        <div class="svc-icon">🧠</div>
+        <div class="svc-title" data-fr="Design & Intelligence Prédictive" data-en="Design & Predictive Intelligence">Design & Intelligence Prédictive</div>
+        <p class="svc-desc" data-fr="Conception, entraînement et validation de modèles ML et NLP robustes pour transformer vos données brutes en insights actionnables. Je m'assure que chaque modèle est aligné sur votre contexte métier réel — pas sur un benchmark théorique." data-en="Design, training and validation of robust ML and NLP models to transform your raw data into actionable insights. I ensure every model is aligned with your real business context — not a theoretical benchmark.">Conception, entraînement et validation de modèles ML et NLP robustes pour transformer vos données brutes en insights actionnables. Je m'assure que chaque modèle est aligné sur votre contexte métier réel — pas sur un benchmark théorique.</p>
+        <div class="svc-pills">
+          <span class="svc-pill">Machine Learning</span>
+          <span class="svc-pill">NLP</span>
+          <span class="svc-pill">Deep Learning</span>
+          <span class="svc-pill">LLM</span>
+          <span class="svc-pill" data-fr="Validation croisée" data-en="Cross-validation">Validation croisée</span>
+        </div>
+      </div>
+
+      <div class="svc-card reveal rd1">
+        <div class="svc-bg-num">02</div>
+        <div class="svc-icon">⚡</div>
+        <div class="svc-title" data-fr="Intégration API & Tableaux de bord" data-en="API Integration & Dashboards">Intégration API & Tableaux de bord</div>
+        <p class="svc-desc" data-fr="Développement d'APIs haute performance et de tableaux de bord sur mesure pour rendre vos modèles interactifs et intégrés aux workflows métier. Vos équipes accèdent aux insights sans friction technique." data-en="High-performance API development and custom dashboards to make your models interactive and integrated into business workflows. Your teams access insights without technical friction.">Développement d'APIs haute performance et de tableaux de bord sur mesure pour rendre vos modèles interactifs et intégrés aux workflows métier. Vos équipes accèdent aux insights sans friction technique.</p>
+        <div class="svc-pills">
+          <span class="svc-pill">REST API</span>
+          <span class="svc-pill">FastAPI</span>
+          <span class="svc-pill">Streamlit</span>
+          <span class="svc-pill">Power BI</span>
+          <span class="svc-pill" data-fr="Intégration métier" data-en="Business integration">Intégration métier</span>
+        </div>
+      </div>
+
+      <div class="svc-card reveal rd2">
+        <div class="svc-bg-num">03</div>
+        <div class="svc-icon">🏗️</div>
+        <div class="svc-title" data-fr="Infrastructure IA Scalable" data-en="Scalable AI Infrastructure">Infrastructure IA Scalable</div>
+        <p class="svc-desc" data-fr="Déploiement de systèmes IA monitorés — de la conteneurisation à l'intégration continue. Je conçois des architectures qui tiennent en production, évoluent avec votre usage, et restent maintenables dans le temps." data-en="Monitored AI system deployment — from containerization to continuous integration. I design architectures that hold in production, scale with your usage, and remain maintainable over time.">Déploiement de systèmes IA monitorés — de la conteneurisation à l'intégration continue. Je conçois des architectures qui tiennent en production, évoluent avec votre usage, et restent maintenables dans le temps.</p>
+        <div class="svc-pills">
+          <span class="svc-pill">Docker</span>
+          <span class="svc-pill">CI/CD</span>
+          <span class="svc-pill">MLOps</span>
+          <span class="svc-pill">Monitoring</span>
+          <span class="svc-pill" data-fr="Cloud deploy" data-en="Cloud deploy">Cloud deploy</span>
+        </div>
+      </div>
+
+      <div class="svc-card reveal rd3">
+        <div class="svc-bg-num">04</div>
+        <div class="svc-icon">🔧</div>
+        <div class="svc-title" data-fr="Stabilisation de Pipelines de Données" data-en="Data Pipeline Stabilization">Stabilisation de Pipelines de Données</div>
+        <p class="svc-desc" data-fr="Mise en place d'une donnée fiable, traçable et gouvernée — essentielle pour toute stratégie IA. Sans données propres, les modèles les plus sophistiqués produisent des résultats inutilisables. Je commence toujours par là." data-en="Building reliable, traceable and governed data — essential for any AI strategy. Without clean data, even the most sophisticated models produce unusable results. I always start here.">Mise en place d'une donnée fiable, traçable et gouvernée — essentielle pour toute stratégie IA. Sans données propres, les modèles les plus sophistiqués produisent des résultats inutilisables. Je commence toujours par là.</p>
+        <div class="svc-pills">
+          <span class="svc-pill" data-fr="Data Quality" data-en="Data Quality">Data Quality</span>
+          <span class="svc-pill">ETL / ELT</span>
+          <span class="svc-pill" data-fr="Gouvernance" data-en="Governance">Gouvernance</span>
+          <span class="svc-pill">Traçabilité</span>
+          <span class="svc-pill">SQL / NoSQL</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="blue-rule"></div>
+
+<!-- DEEP EXPERTISE -->
+<section class="deep-section">
+  <div class="deep-inner">
+    <div class="deep-grid reveal">
+      <div class="deep-left">
+        <div class="section-label" data-fr="Expertise avancée" data-en="Advanced expertise">Expertise avancée</div>
+        <h2 data-fr="LLM,<br>Deep Learning<br><em>& au-delà.</em>" data-en="LLM,<br>Deep Learning<br><em>& beyond.</em>">LLM,<br>Deep Learning<br><em>& au-delà.</em></h2>
+        <p data-fr="Ces technologies sont au cœur de mon expertise. Je les déploie dans des contextes où les décisions ont du poids — santé, juridique, finance, éducation." data-en="These technologies are at the core of my expertise. I deploy them in contexts where decisions carry weight — healthcare, legal, finance, education.">Ces technologies sont au cœur de mon expertise. Je les déploie dans des contextes où les décisions ont du poids — santé, juridique, finance, éducation.</p>
+      </div>
+      <div class="deep-items">
+        <div class="deep-item">
+          <div class="deep-item-icon">🔍</div>
+          <div class="deep-item-body">
+            <div class="deep-item-title" data-fr="RAG — Retrieval-Augmented Generation" data-en="RAG — Retrieval-Augmented Generation">RAG — Retrieval-Augmented Generation</div>
+            <p class="deep-item-desc" data-fr="Architectures de recherche augmentée par LLM pour des réponses sourcées, traçables et vérifiables. Idéal pour les contextes juridiques, médicaux ou documentaires exigeants." data-en="LLM-augmented search architectures for sourced, traceable and verifiable answers. Ideal for demanding legal, medical or documentary contexts.">Architectures de recherche augmentée par LLM pour des réponses sourcées, traçables et vérifiables. Idéal pour les contextes juridiques, médicaux ou documentaires exigeants.</p>
+          </div>
+        </div>
+        <div class="deep-item">
+          <div class="deep-item-icon">🧬</div>
+          <div class="deep-item-body">
+            <div class="deep-item-title" data-fr="Deep Learning & architectures multi-modèles" data-en="Deep Learning & multi-model architectures">Deep Learning & architectures multi-modèles</div>
+            <p class="deep-item-desc" data-fr="Conception de systèmes à double modèle ou multi-niveaux pour des tâches complexes nécessitant hiérarchisation et robustesse — comme le diagnostic médical intelligent." data-en="Design of dual-model or multi-level systems for complex tasks requiring hierarchization and robustness — such as intelligent medical diagnosis.">Conception de systèmes à double modèle ou multi-niveaux pour des tâches complexes nécessitant hiérarchisation et robustesse — comme le diagnostic médical intelligent.</p>
+          </div>
+        </div>
+        <div class="deep-item">
+          <div class="deep-item-icon">💬</div>
+          <div class="deep-item-body">
+            <div class="deep-item-title" data-fr="NLP & traitement de texte spécialisé" data-en="NLP & specialized text processing">NLP & traitement de texte spécialisé</div>
+            <p class="deep-item-desc" data-fr="Extraction d'entités, classification de documents, analyse sémantique et résumé automatique dans des domaines à forte spécificité terminologique." data-en="Entity extraction, document classification, semantic analysis and automatic summarization in domains with high terminological specificity.">Extraction d'entités, classification de documents, analyse sémantique et résumé automatique dans des domaines à forte spécificité terminologique.</p>
+          </div>
+        </div>
+        <div class="deep-item">
+          <div class="deep-item-icon">🔄</div>
+          <div class="deep-item-body">
+            <div class="deep-item-title" data-fr="LLM Workflows & agents autonomes" data-en="LLM Workflows & autonomous agents">LLM Workflows & agents autonomes</div>
+            <p class="deep-item-desc" data-fr="Conception de workflows orchestrés par LLM pour automatiser des processus complexes, de la décision à l'action, avec supervision humaine intégrée." data-en="LLM-orchestrated workflow design to automate complex processes, from decision to action, with integrated human oversight.">Conception de workflows orchestrés par LLM pour automatiser des processus complexes, de la décision à l'action, avec supervision humaine intégrée.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-rule"></div>
+
+<!-- NUMBERS -->
+<div class="numbers-band reveal">
+  <div class="numbers-inner">
+    <div class="num-item">
+      <div class="num-big">+20</div>
+      <div class="num-label" data-fr="Projets livrés" data-en="Projects delivered">Projets livrés</div>
+    </div>
+    <div class="num-item">
+      <div class="num-big">5</div>
+      <div class="num-label" data-fr="Domaines critiques" data-en="Critical domains">Domaines critiques</div>
+    </div>
+    <div class="num-item">
+      <div class="num-big">LLM</div>
+      <div class="num-label" data-fr="RAG & agents" data-en="RAG & agents">RAG & agents</div>
+    </div>
+    <div class="num-item">
+      <div class="num-big">100%</div>
+      <div class="num-label" data-fr="En production" data-en="Production-grade">En production</div>
+    </div>
+  </div>
+</div>
+
+<!-- CASE STUDIES -->
+<section class="cases-section" id="cases">
+  <div class="inner">
+    <div class="cases-header reveal">
+      <div class="section-label" data-fr="Études de cas" data-en="Case studies">Études de cas</div>
+      <h2 data-fr="Projets réels.<br><em>Résultats concrets.</em>" data-en="Real projects.<br><em>Concrete results.</em>">Projets réels.<br><em>Résultats concrets.</em></h2>
+      <p data-fr="Six projets dans des domaines où les décisions ont du poids — du juridique au médical, de la finance à l'éducation." data-en="Six projects in domains where decisions carry weight — from legal to medical, from finance to education.">Six projets dans des domaines où les décisions ont du poids — du juridique au médical, de la finance à l'éducation.</p>
+    </div>
+
+    <!-- FEATURED: JurisSynthèse -->
+    <div class="case-featured reveal">
+      <div class="case-visual">
+        <div class="case-big-icon">⚖️</div>
+      </div>
+      <div class="case-info">
+        <div class="case-domain" data-fr="Droit & Juridique" data-en="Law & Legal">Droit & Juridique</div>
+        <div class="case-title">JurisSynthèse</div>
+        <div class="case-badge" data-fr="★ Projet phare" data-en="★ Flagship project">★ Projet phare</div>
+        <p class="case-desc" data-fr="Plateforme de recherche et synthèse juridique basée sur le RAG et les LLM. Garantit rigueur et traçabilité pour des contextes sensibles où chaque référence doit être vérifiable et sourcée." data-en="Legal research and synthesis platform based on RAG and LLMs. Guarantees rigor and traceability for sensitive contexts where every reference must be verifiable and sourced.">Plateforme de recherche et synthèse juridique basée sur le RAG et les LLM. Garantit rigueur et traçabilité pour des contextes sensibles où chaque référence doit être vérifiable et sourcée.</p>
+        <div class="case-tech">
+          <span class="tech-tag">RAG</span><span class="tech-tag">LLM</span><span class="tech-tag">NLP</span><span class="tech-tag">Vector DB</span><span class="tech-tag">FastAPI</span>
+        </div>
+        <div class="case-impact"><strong data-fr="Impact" data-en="Impact">Impact :</strong> <span data-fr="Réduction drastique du temps de recherche documentaire. Réponses sourcées et auditables en temps réel." data-en="Drastic reduction in document research time. Sourced and auditable answers in real time.">Réduction drastique du temps de recherche documentaire. Réponses sourcées et auditables en temps réel.</span></div>
+      </div>
+    </div>
+
+    <!-- FEATURED: HealthPredict -->
+    <div class="case-featured reveal" style="margin-top:1.5px;border-color:rgba(58,123,213,0.2)">
+      <div class="case-visual" style="order:2">
+        <div class="case-big-icon">🏥</div>
+      </div>
+      <div class="case-info" style="order:1;border-left:3px solid rgba(58,123,213,0.5)">
+        <div class="case-domain" data-fr="Santé & Médecine" data-en="Health & Medicine">Santé & Médecine</div>
+        <div class="case-title">HealthPredict</div>
+        <div class="case-badge" style="background:rgba(58,123,213,0.1);border-color:rgba(58,123,213,0.3);color:var(--accent2)" data-fr="★ Architecture avancée" data-en="★ Advanced architecture">★ Architecture avancée</div>
+        <p class="case-desc" data-fr="Système de diagnostic médical intelligent utilisant une architecture à double modèle et des techniques avancées de Deep Learning pour une aide à la décision clinique performante et responsable." data-en="Intelligent medical diagnostic system using a dual-model architecture and advanced Deep Learning techniques for high-performance and responsible clinical decision support.">Système de diagnostic médical intelligent utilisant une architecture à double modèle et des techniques avancées de Deep Learning pour une aide à la décision clinique performante et responsable.</p>
+        <div class="case-tech">
+          <span class="tech-tag">Deep Learning</span><span class="tech-tag" data-fr="Double modèle" data-en="Dual model">Double modèle</span><span class="tech-tag">PyTorch</span><span class="tech-tag">MLOps</span>
+        </div>
+        <div class="case-impact"><strong data-fr="Impact" data-en="Impact">Impact :</strong> <span data-fr="Aide à la décision clinique fiable avec explicabilité intégrée pour les praticiens." data-en="Reliable clinical decision support with built-in explainability for practitioners.">Aide à la décision clinique fiable avec explicabilité intégrée pour les praticiens.</span></div>
+      </div>
+    </div>
+
+    <!-- 3 CARDS -->
+    <div class="cases-grid" style="margin-top:1.5px">
+      <div class="case-card reveal">
+        <div class="cc-icon">💰</div>
+        <div class="cc-domain" data-fr="Finance" data-en="Finance">Finance</div>
+        <div class="cc-title">Finance RAG</div>
+        <p class="cc-desc" data-fr="Architecture d'entreprise pour le raisonnement financier avec pipelines robustes d'ingestion et d'embedding pour une scalabilité maximale." data-en="Enterprise architecture for financial reasoning with robust ingestion and embedding pipelines for maximum scalability.">Architecture d'entreprise pour le raisonnement financier avec pipelines robustes d'ingestion et d'embedding pour une scalabilité maximale.</p>
+        <div class="cc-tags"><span class="cc-tag">RAG</span><span class="cc-tag">Embeddings</span><span class="cc-tag" data-fr="Scalabilité" data-en="Scalability">Scalabilité</span></div>
+      </div>
+      <div class="case-card reveal rd1">
+        <div class="cc-icon">🛒</div>
+        <div class="cc-domain" data-fr="E-commerce" data-en="E-commerce">E-commerce</div>
+        <div class="cc-title" data-fr="Prédiction du Churn" data-en="Churn Prediction">Prédiction du Churn</div>
+        <p class="cc-desc" data-fr="Moteur de modélisation pour identifier les clients à risque via des approches ML fiables, reproductibles et actionnables par les équipes métier." data-en="Modeling engine to identify at-risk customers via reliable, reproducible ML approaches actionable by business teams.">Moteur de modélisation pour identifier les clients à risque via des approches ML fiables, reproductibles et actionnables par les équipes métier.</p>
+        <div class="cc-tags"><span class="cc-tag">ML</span><span class="cc-tag">Classification</span><span class="cc-tag">Dashboard</span></div>
+      </div>
+      <div class="case-card reveal rd2">
+        <div class="cc-icon">🎓</div>
+        <div class="cc-domain" data-fr="Éducation & ONG" data-en="Education & NGO">Éducation & ONG</div>
+        <div class="cc-title">Edusight</div>
+        <p class="cc-desc" data-fr="Système centralisant les données éducatives pour transformer les performances académiques en insights stratégiques pour ONG et décideurs politiques." data-en="System centralizing educational data to transform academic performance into strategic insights for NGOs and policy makers.">Système centralisant les données éducatives pour transformer les performances académiques en insights stratégiques pour ONG et décideurs politiques.</p>
+        <div class="cc-tags"><span class="cc-tag">Data centralization</span><span class="cc-tag">Analytics</span><span class="cc-tag">Impact</span></div>
+      </div>
+    </div>
+
+    <!-- LAST: MedData -->
+    <div class="case-full reveal" style="margin-top:1.5px">
+      <div class="cf-icon">🔬</div>
+      <div class="cf-body">
+        <div class="cf-domain" data-fr="Santé — Données cliniques" data-en="Health — Clinical Data">Santé — Données cliniques</div>
+        <div class="cf-title">MedData Foundation</div>
+        <p class="cf-desc" data-fr="Plateforme de données cliniques assurant la qualité, la traçabilité et la conformité réglementaire pour les environnements de santé. Une infrastructure pensée pour durer et être auditée." data-en="Clinical data platform ensuring quality, traceability and regulatory compliance for healthcare environments. An infrastructure built to last and be audited.">Plateforme de données cliniques assurant la qualité, la traçabilité et la conformité réglementaire pour les environnements de santé. Une infrastructure pensée pour durer et être auditée.</p>
+      </div>
+      <div class="cf-tags">
+        <span class="cc-tag" data-fr="Conformité" data-en="Compliance">Conformité</span>
+        <span class="cc-tag" data-fr="Données cliniques" data-en="Clinical data">Données cliniques</span>
+        <span class="cc-tag">Data Governance</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="gold-rule"></div>
+
+<!-- CTA -->
+<section class="cta reveal">
+  <div class="cta-inner">
+    <div class="section-label" style="justify-content:center;margin-bottom:1.5rem" data-fr="Travaillons ensemble" data-en="Let's work together">Travaillons ensemble</div>
+    <h2 data-fr="Vous avez un projet IA.<br><em>Parlons vrai.</em>" data-en="You have an AI project.<br><em>Let's talk straight.</em>">Vous avez un projet IA.<br><em>Parlons vrai.</em></h2>
+    <p data-fr="Je vous dis honnêtement si l'IA est la bonne réponse — et si oui, comment la construire pour qu'elle fonctionne vraiment." data-en="I'll tell you honestly whether AI is the right answer — and if so, how to build it so it actually works.">Je vous dis honnêtement si l'IA est la bonne réponse — et si oui, comment la construire pour qu'elle fonctionne vraiment.</p>
+    <div class="cta-btns">
+      <a href="../child/form.html" class="btn-gold" data-fr="Démarrer le diagnostic →" data-en="Start the diagnostic →">Démarrer le diagnostic →</a>
+      <a href="../home.html#packs" class="btn-ghost" data-fr="Voir les packs" data-en="View packages">Voir les packs</a>
+      <a href="../child/about.html" class="btn-blue" data-fr="L'équipe" data-en="The team">L'équipe</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Clar<span>IA</span> Consulting</div>
+  <div data-fr="Abdias Arsène Z. · Consultant en Structuration & IA · Cotonou, Bénin" data-en="Abdias Arsène Z. · Project Structuring & AI Consultant · Cotonou, Benin">Abdias Arsène Z. · Consultant en Structuration & IA · Cotonou, Bénin</div>
+  <div>© 2025</div>
+</footer>
+
+<script>
+var lang='fr';
+function setLang(l){
+  lang=l;
+  document.getElementById('btn-fr').classList.toggle('active',l==='fr');
+  document.getElementById('btn-en').classList.toggle('active',l==='en');
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-fr],[data-en]').forEach(function(el){
+    var t=el.getAttribute('data-'+l);
+    if(!t)return;
+    if(['H1','H2','H3'].includes(el.tagName)) el.innerHTML=t;
+    else el.textContent=t;
+  });
+}
+var io=new IntersectionObserver(function(e){
+  e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('visible');io.unobserve(x.target)}});
+},{threshold:0.07});
+document.querySelectorAll('.reveal').forEach(function(r){io.observe(r)});
+</script>
+</body>
+</html>

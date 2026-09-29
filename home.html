@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClarIA Consulting – Abdias Arsène Z.</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/home.css">
+<link rel="stylesheet" href="./assets/css/responsive.css">
+</head>
+<body>
+
+<nav>
+  <a href="./home.html">
+    <div class="logo">Clar<span>IA</span> Consulting</div>
+  </a>
+  <div class="nav-links" id="nav-links-home">
+    <a href="#services" data-fr="Domaines" data-en="Fields">Domaines</a>
+    <a href="#packs" data-fr="Offres" data-en="Packages">Offres</a>
+    <a href="./child/about.html" class="active" data-fr="L'équipe" data-en="Team">L'équipe</a>
+    <a href="./child/process.html" class="active"   data-fr="Processus" data-en="Process">Processus</a>
+
+  </div>
+  <button class="hamburger" id="hamburger-home" onclick="toggleMenu(this, 'nav-links-home')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-right">
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btn-fr" onclick="setLang('fr')">FR</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+    <button class="nav-cta" onclick="window.location.href='./child/form.html'" style="margin-left:1rem" data-fr=" Votre demande" data-en="Your Inquiry">Votre demande</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge" data-fr="Consultant · Cotonou, Bénin" data-en="Consultant · Cotonou, Benin">Consultant · Cotonou, Bénin</div>
+    <h1 data-fr="Voir <em>clair</em><br>avant d'agir." data-en="See <em>clearly</em><br>before you act.">Voir <em>clair</em><br>avant d'agir.</h1>
+    <p data-fr="Je transforme vos idées en projets structurés, pilotés par la donnée. Du cadrage initial au déploiement de solutions IA, j'accompagne entrepreneurs, associations et organisations à chaque étape critique." data-en="I turn your ideas into structured, data-driven projects. From initial framing to AI solution deployment, I guide entrepreneurs, associations and organizations through every critical step.">Je transforme vos idées en projets structurés, pilotés par la donnée. Du cadrage initial au déploiement de solutions IA, j'accompagne entrepreneurs, associations et organisations à chaque étape critique.</p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="window.open('#packs','_blank')" data-fr="Découvrir les offres" data-en="Explore packages">Découvrir les offres</button>
+      <button class="btn-outline" 
+        onclick="window.open('./child/process.html','_blank')"
+        data-fr="Comment ça marche ?" 
+        data-en="How does it work?">
+        Comment ça marche ?
+      </button>
+
+    </div>
+  </div>
+  <div class="hero-stats">
+    <a href="#packs" class="stat"><div class="stat-num">3</div><div class="stat-label" data-fr="Packs disponibles" data-en="Available packages">Packs disponibles</div></a>
+    <a href="./child/ia_data.html" class="stat"><div class="stat-num"data-fr="IA" data-en="AI">IA</div><div class="stat-label" data-fr="& Données" data-en="& Data">& Données</div></a>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label" data-fr="Sur mesure" data-en="Tailored">Sur mesure</div></div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div>
+      <div class="section-tag" data-fr="À propos" data-en="About">À propos</div>
+      <h2>Abdias Arsène Z.</h2>
+      <div class="about-quote" data-fr="« Transformez vos idées en projets clairs, structurés et réalisables. »" data-en="&ldquo;Turn your ideas into clear, structured and achievable projects.&rdquo;">« Transformez vos idées en projets clairs, structurés et réalisables. »</div>
+    </div>
+    <div>
+      <p class="about-body" data-fr="Consultant en structuration de projet et stratégie data basé à Cotonou, j'interviens à l'intersection de la méthode projet rigoureuse et de l'intelligence artificielle appliquée. Mon rôle : vous aider à voir clair avant de vous lancer, puis construire avec vous les solutions qui font la différence." data-en="Project structuring and data strategy consultant based in Cotonou, I operate at the intersection of rigorous project methodology and applied artificial intelligence. My role: help you see clearly before you launch, then build the solutions that make the difference together.">Consultant en structuration de projet et stratégie data basé à Cotonou, j'interviens à l'intersection de la méthode projet rigoureuse et de l'intelligence artificielle appliquée. Mon rôle : vous aider à voir clair avant de vous lancer, puis construire avec vous les solutions qui font la différence.</p>
+      <div class="about-tags">
+        <span class="tag" data-fr="Structuration de projet" data-en="Project Structuring">Structuration de projet</span>
+        <span class="tag" data-fr="Conseil IA & Data" data-en="AI & Data Consulting">Conseil IA & Data</span>
+        <span class="tag">Machine Learning</span>
+        <span class="tag">NLP</span>
+        <span class="tag" data-fr="Roadmap stratégique" data-en="Strategic Roadmap">Roadmap stratégique</span>
+        <span class="tag" data-fr="Accompagnement" data-en="Coaching">Accompagnement</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- SERVICES -->
+<section id="services" style="padding:6rem 4rem">
+  <div class="services">
+    <div class="services-header">
+      <div>
+        <div class="section-tag" data-fr="Expertises" data-en="Expertise">Expertises</div>
+        <h2 data-fr="Mes domaines<br>d'intervention" data-en="My areas<br>of expertise">Mes domaines<br>d'intervention</h2>
+      </div>
+      <p style="font-size:0.88rem;color:#a0a8b8;max-width:300px;font-weight:300" data-fr="Chaque mission part de votre problématique réelle, jamais d'une solution prête à l'emploi." data-en="Every engagement starts from your real challenge, never from an off-the-shelf solution.">Chaque mission part de votre problématique réelle, jamais d'une solution prête à l'emploi.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-num">01</div>
+        <div class="service-icon">🧭</div>
+        <h3 data-fr="Clarification & Structuration" data-en="Clarification & Structuring">Clarification & Structuration</h3>
+        <p data-fr="Transformer une idée, un besoin ou un problème en projet clair et structuré." data-en="Turn an idea, a need, or a problem into a clear and structured project.">Transformer une idée, un besoin ou un problème en projet clair et structuré.</p>
+        <ul class="service-features">
+          <li data-fr="Clarification de projet" data-en="Project clarification">Clarification de projet</li>
+          <li data-fr="Structuration d'idées" data-en="Idea structuring">Structuration d'idées</li>
+          <li data-fr="Business model" data-en="Idea structuring">Structuration d'idées</li>
+          <li data-fr="Planification & roadmap" data-en="Planning & roadmap">Planification & roadmap</li>
+          <li data-fr="Orientation stratégique" data-en="Strategic orientation">Orientation stratégique</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-num">02</div>
+        <div class="service-icon">🤖</div>
+        <h3 data-fr="Conseil IA, Data & Optimisation" data-en="AI, Data & Optimization Consulting">Conseil IA, Data & Optimisation</h3>
+        <p data-fr="Exploiter les données, l'IA et l'automatisation pour améliorer vos performances et vos processus." data-en="Leverage data, AI, and automation to improve your performance and processes.">Exploiter les données, l'IA et l'automatisation pour améliorer vos performances et vos processus.</p>
+        <ul class="service-features">
+          <li data-fr="Solutions IA & Data sur mesure" data-en="Data audit & strategy">Solutions IA & Data sur mesure</li>
+          <li data-fr="LLM & systèmes d'agents IA" data-en="LLM & AI agents system">LLM & systèmes d'agents IA</li>
+          <li data-fr="Études de marché & analyse des données" data-en="Market Research & Data Analysis">Études de marché & analyse des données</li>
+          <li data-fr="Automatisation des tâches" data-en="Task Automation">Automatisation des tâches</li>
+          <li data-fr="OOptimisation des processus" data-en="Process Optimization">Optimisation des processus</li>
+          <li data-fr="Tableaux de bord & systèmes décisionnels" data-en="Dashboards & Decision-Support Systems">Tableaux de bord & systèmes décisionnels</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-num">03</div>
+        <div class="service-icon">⚙️</div>
+        <h3 data-fr="Conseil en Affaires & Négociation" data-en="Business & Negotiation Consulting">Conseil en Affaires & Négociation</h3>
+        <p data-fr="Accompagner les décisions, opportunités et négociations à fort enjeu." data-en="Provide guidance on high-stakes decisions, opportunities, and negotiations.">Accompagner les décisions, opportunités et négociations à fort enjeu.</p>
+        <ul class="service-features">
+          <li data-fr="Analyse d'opportunités d'affaires" data-en="Analysis of business opportunities">Analyse d'opportunités d'affaires</li>
+          <li data-fr="Stratégie de négociation" data-en="Negotiation strategy">Stratégie de négociation</li>
+          <li data-fr="Structuration de partenariats" data-en="Structuring partnerships">Structuration de partenariats</li>
+          <li data-fr="Conseil stratégique" data-en="Strategic consulting">Conseil stratégique</li>
+          <li data-fr="Préparation aux négociationss" data-en="Negotiation preparation">Préparation aux négociations</li>
+          <li data-fr="Appui aux décisions à fort enjeu" data-en="Support for high-stakes decisions">Appui aux décisions à fort enjeu</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- PACKS -->
+<section class="packs-section" id="packs">
+  <!-- <div id="loading" 
+    style="display:none;margin-top:1rem;font-size:1rem;color:#555;">
+  ⏳ Un instant... En tournant...
+  </div> -->
+  <div class="packs-inner">
+    <div class="section-tag" data-fr="Offres de consulting" data-en="Consulting packages">Offres de consulting</div>
+    <h2 data-fr="Choisissez votre<br>niveau d'accompagnement" data-en="Choose your<br>level of support">Choisissez votre<br>niveau d'accompagnement</h2>
+    <div class="packs-grid">
+      <div class="pack">
+        <div class="pack-label">Pack 1</div>
+        <h3 data-fr="Clarté Initiale" data-en="Initial Clarity">Clarté Initiale</h3>
+        <div class="pack-tagline" data-fr="Sortir du flou" data-en="Cut through the fog">Sortir du flou</div>
+        <div class="pack-price" data-fr="À partir de 25 000 <span>FCFA · ≈ 40€</span>" data-en="From 25,000 <span>FCFA · ≈ €40</span>">À partir de 25 000 <span>FCFA · ≈ 40€</span></div>
+        <ul class="pack-features">
+          <li data-fr="Analyse de l'idée" data-en="Idea analysis">Analyse de l'idée</li>
+          <li data-fr="Clarification de l'objectif" data-en="Objective clarification">Clarification de l'objectif</li>
+          <li data-fr="Identification du problème" data-en="Problem identification">Identification du problème</li>
+          <li data-fr="Premières orientations" data-en="Initial directions">Premières orientations</li>
+        </ul>
+        <button class="pack-btn" onclick="window.open('./child/form.html','_blank')"  data-fr="Démarrer →" data-en="Get started →">Démarrer →</button>
+      </div>
+      <div class="pack featured">
+        <div class="pack-badge" data-fr="Le plus choisi" data-en="Most popular">Le plus choisi</div>
+        <div class="pack-label">Pack 2</div>
+        <h3 data-fr="Structuration de Projet" data-en="Project Structuring">Structuration de Projet</h3>
+        <div class="pack-tagline" data-fr="Votre plan d'action complet" data-en="Your complete action plan">Votre plan d'action complet</div>
+        <div class="pack-price" data-fr="75 000 – 200 000 <span>FCFA · 120–320€</span>" data-en="75,000 – 200,000 <span>FCFA · €120–320</span>">75 000 – 200 000 <span>FCFA · 120–320€</span></div>
+        <ul class="pack-features">
+          <li data-fr="Plan d'action détaillé" data-en="Detailed action plan">Plan d'action détaillé</li>
+          <li data-fr="Découpage du projet" data-en="Project breakdown">Découpage du projet</li>
+          <li data-fr="Besoins & risques" data-en="Needs & risks">Besoins & risques</li>
+          <li data-fr="Roadmap claire" data-en="Clear roadmap">Roadmap claire</li>
+        </ul>
+        <button class="pack-btn"  onclick="window.open('./child/form.html','_blank')"  data-fr="Démarrer →" data-en="Get started →">Démarrer →</button>
+      </div>
+      <div class="pack">
+        <div class="pack-label">Pack 3</div>
+        <h3 data-fr="Accompagnement Projet" data-en="Project Coaching">Accompagnement Projet</h3>
+        <div class="pack-tagline" data-fr="Suivi & coaching" data-en="Ongoing support & coaching">Suivi & coaching</div>
+          <!-- <div class="pack-price">315 000 – 500 000 <span data-fr="FCFA/mois · 315–500€/mois" data-en="FCFA/month · 315–500€/month">FCFA/mois · 315–500€/mois</span></div> -->
+        <ul class="pack-features">
+          <li data-fr="Suivi personnalisé" data-en="Personalized follow-up">Suivi personnalisé</li>
+          <li data-fr="Ajustement stratégique" data-en="Strategic adjustment">Ajustement stratégique</li>
+          <li data-fr="Décisions & validations" data-en="Decisions & validations">Décisions & validations</li>
+          <li data-fr="Corrections en continu" data-en="Continuous corrections">Corrections en continu</li>
+        </ul>
+        <button class="pack-btn" 
+            onclick="window.open('https://wa.me/2290160985566?text=Bonjour%2C%0AVous%20allez%20bien.%0AJ%27ai%20un%20projet.%20Puis-je%20Prendre%20rendez-vous%3F','_blank')" 
+            data-fr="Écrire à Abdias →" 
+            data-en="Chat with Abdias →">
+          Écrire à Abdias →
+        </button>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- CONTACT -->
+<section id="contact" style="padding:6rem 4rem">
+  <div class="contact-section">
+    <div class="section-tag" style="justify-content:center">Contact</div>
+    <h2 data-fr="Prêt à structurer<br>votre projet ?" data-en="Ready to structure<br>your project?">Prêt à structurer<br>votre projet ?</h2>
+    <p style="color:#a0a8b8;font-weight:300;margin-top:0.8rem" data-fr="Prenons 30 minutes pour explorer votre problématique. Aucun engagement, juste de la clarté." data-en="Let's take 30 minutes to explore your challenge. No commitment, just clarity.">Prenons 30 minutes pour explorer votre problématique. Aucun engagement, juste de la clarté.</p>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="contact-item-icon">📞</div>
+        <div><div class="contact-item-label" data-fr="Téléphone" data-en="Phone">Téléphone</div><div class="contact-item-value">+229 01 60 98 55 66</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">✉️</div>
+        <div><div class="contact-item-label">Email</div><div class="contact-item-value">abdiasarsene@gmail.com</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">📍</div>
+        <div><div class="contact-item-label" data-fr="Localisation" data-en="Location">Localisation</div><div class="contact-item-value" data-fr="Cotonou, Bénin" data-en="Cotonou, Benin">Cotonou, Bénin</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">🌐</div>
+        <div><div class="contact-item-label" data-fr="Réseaux sociaux" data-en="Social media">Réseaux sociaux</div><div class="contact-item-value">LinkedIn · X · Facebook : Abdias Arsène. Z</div></div>
+      </div>
+    </div>
+      <button class="btn-primary" 
+              style="margin-top:2.5rem;padding:1rem 3rem;font-size:0.9rem" 
+              data-fr="Ecrire à Abdias" data-en="Chat with Abdias"
+              onclick="window.open('https://wa.me/2290160985566?text=Bonjour%2C%0AVous%20allez%20bien.%0AJ%27ai%20un%20projet.%20Puis-je%20Prendre%20rendez-vous%3F','_blank')">
+        Ecrire à Abdias ↗
+      </button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Clar<span>IA</span> Consulting</div>
+  <div data-fr="Abdias Arsène Z. · Consultant en Structuration & IA · Cotonou, Bénin" data-en="Abdias Arsène Z. · Project Structuring & AI Consultant · Cotonou, Benin">Abdias Arsène Z. · Consultant en Structuration & IA · Cotonou, Bénin</div>
+  <div>© 2025</div>
+</footer>
+
+<script src="./assets/js/lang.js"></script>
+<script>
+function toggleMenu(btn, menuId){
+  btn.classList.toggle("open");
+  document.getElementById(menuId).classList.toggle("open");
+}
+</script>
+</body>
+</html>

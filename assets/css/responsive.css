@@ -1,0 +1,194 @@
+/* ═══════════════════════════════════════════════════════
+   CLARIA CONSULTING — RESPONSIVE GLOBAL
+   Mobile-first · Tablette (≤768px) · Mobile (≤480px)
+═══════════════════════════════════════════════════════ */
+
+/* ── HAMBURGER (partagé) ── */
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none;z-index:200}
+.hamburger span{display:block;width:22px;height:2px;background:var(--white);border-radius:2px;transition:all 0.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ══════════════════════════
+   HOME.CSS RESPONSIVE
+══════════════════════════ */
+@media(max-width:900px){
+  /* Nav */
+  nav{padding:1rem 1.5rem}
+  .nav-links{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(8,15,30,0.98);flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;font-size:1.1rem;z-index:150}
+  .nav-links.open{display:flex}
+  .hamburger{display:flex}
+  .nav-right{gap:0.5rem}
+  .nav-cta{padding:0.45rem 1rem;font-size:0.75rem}
+
+  /* Hero */
+  .hero{padding:7rem 1.5rem 3rem;min-height:auto}
+  .hero-content{max-width:100%}
+  .hero h1{font-size:clamp(2.2rem,7vw,3.5rem)}
+  .hero p{font-size:0.95rem}
+  .hero-stats{position:static;flex-direction:row;justify-content:center;margin-top:3rem;gap:1rem;transform:none}
+  .stat{padding:1rem 1.2rem}
+  .stat-num{font-size:1.5rem}
+  .stat-label{font-size:0.65rem}
+
+  /* About */
+  .about-inner{grid-template-columns:1fr;gap:2rem}
+
+  /* Services */
+  section[id="services"]{padding:4rem 1.5rem}
+  .services-grid{grid-template-columns:1fr}
+  .services-header{flex-direction:column;align-items:flex-start}
+
+  /* Packs */
+  .packs-section{padding:4rem 1.5rem}
+  .packs-grid{grid-template-columns:1fr;gap:1rem}
+  .pack.featured{order:-1}
+
+  /* Contact */
+  section[id="contact"]{padding:4rem 1.5rem}
+  .contact-grid{grid-template-columns:1fr}
+
+  /* Footer */
+  footer{flex-direction:column;gap:0.8rem;text-align:center;padding:2rem 1.5rem}
+
+  /* Gold divider */
+  .gold-divider{margin:0 1.5rem}
+}
+
+@media(max-width:480px){
+  nav{padding:0.9rem 1rem}
+  .logo{font-size:1.1rem}
+  .hero{padding:6rem 1rem 2.5rem}
+  .hero h1{font-size:clamp(1.9rem,8vw,2.8rem)}
+  .hero-actions{flex-direction:column;width:100%}
+  .hero-actions .btn-primary,.hero-actions .btn-outline{width:100%;text-align:center}
+  .hero-stats{flex-direction:column;align-items:center;gap:0.8rem}
+  .stat{width:100%;max-width:280px}
+  .pack{padding:1.8rem 1.2rem}
+  .pack-badge{font-size:0.6rem;padding:0.2rem 0.7rem}
+  .contact-item{padding:1rem 1.2rem}
+}
+
+/* ══════════════════════════
+   PROCESS.CSS RESPONSIVE
+══════════════════════════ */
+@media(max-width:900px){
+  /* Hero process */
+  .hero.process-hero,
+  div.hero{padding:8rem 1.5rem 3rem}
+  .eyebrow{font-size:0.65rem}
+
+  /* Strip */
+  .strip{padding:1.5rem 1.5rem}
+  .strip-label{font-size:0.65rem}
+  .strip-arrow{width:30px;margin:0 0.5rem}
+
+  /* Steps */
+  .steps-section{padding:4rem 1.5rem}
+  .steps-inner{padding:0}
+  .step-card{grid-template-columns:50px 1fr}
+  .step-left{padding:2rem 0 2rem 1rem}
+  .step-big-num{font-size:2.5rem}
+  .step-right{padding:2rem 1.5rem}
+  .step-details{flex-direction:column;gap:0.8rem}
+  .step-who{flex-wrap:wrap}
+
+  /* Guarantee */
+  .guarantee{padding:4rem 1.5rem}
+  .guarantee-grid{grid-template-columns:1fr}
+
+  /* CTA */
+  .cta{padding:4rem 1.5rem}
+  .cta-btns{flex-direction:column;align-items:center}
+  .btn-gold,.btn-ghost{width:100%;max-width:320px;text-align:center}
+
+  /* Footer */
+  footer{flex-direction:column;gap:0.8rem;text-align:center;padding:2rem 1.5rem}
+}
+
+@media(max-width:480px){
+  .strip{padding:1rem}
+  .strip-inner{gap:0}
+  .strip-num{width:26px;height:26px;font-size:0.65rem}
+  .strip-label{font-size:0.6rem}
+  .strip-arrow{width:20px;margin:0 0.25rem}
+  .step-card{grid-template-columns:40px 1fr}
+  .step-left{padding:1.5rem 0 1.5rem 0.8rem}
+  .step-big-num{font-size:2rem}
+  .step-right{padding:1.5rem 1rem}
+  .step-title{font-size:1.1rem}
+  .step-badge{font-size:0.6rem;padding:0.2rem 0.6rem}
+  .who-pill{font-size:0.68rem;padding:0.2rem 0.5rem}
+  .step-desc{font-size:0.83rem}
+  .guarantee-item{padding:1.5rem 1.2rem}
+}
+
+/* ══════════════════════════
+   ABOUT.CSS RESPONSIVE
+══════════════════════════ */
+@media(max-width:900px){
+  .hero.about-hero{min-height:70vh;grid-template-columns:1fr}
+  .hero-right{display:none}
+  .hero-left{padding:8rem 1.5rem 3rem}
+  .about-inner-grid,.phil-grid,.deep-grid,.team-intro{grid-template-columns:1fr;gap:2rem}
+  .team-section{padding:4rem 1.5rem}
+  .member-featured,.member-secondary{grid-template-columns:1fr}
+  .member-img-wrap{min-height:300px;order:0!important}
+  .member-info{order:1!important;padding:2rem 1.5rem}
+  .photos-strip{grid-template-columns:1fr}
+  .strip-photo{height:200px}
+  .cta-section{padding:4rem 1.5rem}
+  .inner{padding:0 1.5rem}
+}
+
+@media(max-width:480px){
+  .hero-left{padding:7rem 1rem 2.5rem}
+  .about-quote{font-size:1.1rem}
+  .member-name{font-size:1.5rem}
+  .member-quote{font-size:1rem}
+  .phil-values{grid-template-columns:1fr}
+}
+
+/* ══════════════════════════
+   IA_DATA.CSS RESPONSIVE
+══════════════════════════ */
+@media(max-width:900px){
+  .services-grid.ia-grid{grid-template-columns:1fr}
+  .deep-grid{grid-template-columns:1fr;gap:2rem}
+  .cases-grid{grid-template-columns:1fr}
+  .case-featured{grid-template-columns:1fr}
+  .case-visual{min-height:200px;padding:2rem}
+  .case-big-icon{font-size:3.5rem}
+  .case-full{grid-template-columns:auto 1fr;gap:1rem}
+  .numbers-inner{grid-template-columns:repeat(2,1fr)}
+  .num-item{border-right:none;border-bottom:1px solid rgba(255,255,255,0.06)}
+}
+
+@media(max-width:480px){
+  .hero-tags{gap:0.4rem}
+  .hero-tag{font-size:0.65rem;padding:0.25rem 0.6rem}
+  .case-info{padding:1.5rem 1rem}
+  .case-tech{gap:0.3rem}
+  .numbers-inner{grid-template-columns:1fr 1fr}
+  .num-big{font-size:2rem}
+}
+
+/* ══════════════════════════
+   FORM.CSS RESPONSIVE (renfort)
+══════════════════════════ */
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem}
+  .nav-links{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(8,15,30,0.98);flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;font-size:1.1rem;z-index:150}
+  .nav-links.open{display:flex}
+  .hamburger{display:flex}
+}
+@media(max-width:480px){
+  .page{padding:1.5rem 1rem 4rem}
+  .form-header{padding-top:4.5rem}
+  .form-title{font-size:1.5rem}
+  .radio-group-row{grid-template-columns:1fr}
+  .btn-row{flex-direction:column-reverse}
+  .btn-next,.btn-back{width:100%;text-align:center}
+  input[type=text],input[type=email],input[type=tel],textarea{font-size:1rem}
+}
