@@ -24,7 +24,7 @@
  */
 
 // ── CONFIG ── Remplacez par l'URL de votre Web App Apps Script
-var SHEETS_URL = 'hhttps://script.google.com/macros/s/AKfycbxtewg2oOieEg2-XHl2oQyCsT1naPEDVIJbQaTYUGhQJUCXu7MQmFAiNIXbkrzQeE073g/exec';
+var SHEETS_URL = 'https://script.google.com/macros/s/AKfycbxXAq23-PXADx7ayU-geEuFcjsiwScPgg4EXkStUy_ZOkTQKq3l4HTNnVFhW7PXu5akAw/exec';
 
 // ID unique par session (persiste pendant le remplissage)
 var SESSION_ID = 'claria_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7);
